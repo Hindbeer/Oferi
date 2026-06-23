@@ -58,8 +58,6 @@ async def main() -> None:
 
     dp.include_routers(main_router)
     dp.message.middleware(AlbumMiddleware())
-    dp.message.outer_middleware(TranslateMiddleware())
-    dp.callback_query.outer_middleware(TranslateMiddleware())
     await bot.delete_webhook(drop_pending_updates=True)
     await dp.start_polling(bot)
 
