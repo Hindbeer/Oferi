@@ -43,6 +43,19 @@ cd Oferi/src
 uv run main.py
 ```
 
+## Launch using Docker
+
+1. Clone the repository
+```bash
+git clone https://github.com/Hindbeer/Oferi
+cd Oferi/src
+```
+2. Fill in `.env` according to the [documentation](#documentation--in-development-)
+3. Project launch
+```bash
+docker-compose up --build
+```
+
 ## Useful Links
 
 Links that may be useful to you
